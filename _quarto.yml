@@ -38,6 +38,7 @@ citation:
   publisher: "French Statistical Society"
   issn: "2824-7795"
   url: "https://computo-journal.org/published-202312-cleynen-local/"
+  pdf-url: "https://computo-journal.org/published-202312-cleynen-local/main.pdf"
   issued: "2023-12-14"
 google-scholar: true  
 bibliography: references.bib
